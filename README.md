@@ -24,3 +24,11 @@ Available for project-based work and remote development support for agencies wit
 ## Contact
 
 GitHub: https://github.com/Devv66
+LinkedIn: https://www.linkedin.com/in/dev-notex
+
+Devpost: https://devpost.com/notex
+
+YouTube: https://www.youtube.com/@NextLevelHub-NLH
+
+HackerOne: https://hackerone.com/devnotex
+
